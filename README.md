@@ -9,7 +9,7 @@ Built for the "Interactive Geo Data Explorer" take-home assessment.
 ## Features
 
 - **Import data two ways**
-  - Upload a `.csv` or `.json` file (drag-and-drop or click-to-browse)
+  - Upload a `.csv` or `.json` file, it is in the public folder (drag-and-drop or click-to-browse)
   - Add records manually through a form
 - **Robust validation** — invalid or incomplete records (missing city, out-of-range coordinates, no numeric field) are never dropped silently or allowed to crash the app; they're flagged and listed with the specific reason
 - **Data operations, all working together**
