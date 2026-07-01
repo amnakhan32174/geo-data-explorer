@@ -119,14 +119,13 @@ Both intentionally include:
 
 ---
 
-## Design notes / decisions worth knowing
-
+## Design notes
 - **Validation never throws.** Every record — whether from a file or the manual form — passes through the same `validateRecord()` function, which always returns a record object tagged `valid: true/false` rather than throwing an error. This means one bad row can never crash an import.
 - **Category labels are stable.** Low/Medium/High bucket boundaries are calculated from the _entire_ valid dataset's min/max, not from whatever's currently filtered/searched — so a city's category doesn't flicker as you type in the search box.
 - **Duplicate coordinates are only adjusted visually on the map.** The table always shows each record's real, unmodified coordinates; only the map markers are nudged apart so overlapping pins stay clickable.
 - **No backend.** All processing is client-side. This was a deliberate scope decision — the brief marks backend implementation as optional, and nothing in this tool requires server-side persistence, authentication, or heavy processing.
 
-## Known limitations / possible future improvements
+## Known limitations
 
 - Data doesn't persist across a page refresh (no `localStorage` yet) — each session starts fresh
 - Category is displayed but not currently filterable as its own control
